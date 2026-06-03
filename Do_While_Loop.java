@@ -1,0 +1,10 @@
+package loopsStatement;
+
+public class Do_While_Loop {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}
